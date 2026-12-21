@@ -1,0 +1,6 @@
+distancia: 5
+atras
+distancia: 20
+lento
+distancia: 50
+adelante
