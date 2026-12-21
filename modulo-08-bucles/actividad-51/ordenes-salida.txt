@@ -1,0 +1,5 @@
+adelante
+izquierda
+adelante
+derecha
+parar
